@@ -39,5 +39,5 @@ jobs:
           context: .
           push: true
           tags: |
-           addyy27/wisecow:latest
-           addyy27/wisecow:${{ github.sha }}
+            addyy27/wisecow:latest
+            addyy27/wisecow:${{ github.sha }}
